@@ -1,16 +1,23 @@
-# audio_project
+# Audio Frontend 🎧
 
-A new Flutter project.
+A Flutter project for building an audio application frontend with UI screens, audio controls, playlists, and more.
 
-## Getting Started
+## 📌 Overview
 
-This project is a starting point for a Flutter application.
+This is the **frontend UI** for an audio application built using **Flutter**.  
+It includes screens for:
+- Audio Player
+- Playlist
+- Search
+- User Interface
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+✔ Clean and responsive UI  
+✔ Audio playing support  
+✔ Playlist screen  
+✔ Search and navigation  
+✔ Cross-platform support (Android, iOS, Web, Desktop)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📂 Project Structure
+
